@@ -1,0 +1,12 @@
+DATA/
+
+# Local pretrained or fine-tuned weights
+Notebook - RFDETR/rf-detr-base.pth
+Notebook - RFDETR/outputs/rfdetr_finetuned/*.pth
+Notebook - RFDETR/outputs/rfdetr_finetuned/*.ckpt
+
+Notebook - RTDETR/models/rtdetr_r50vd/
+Notebook - RTDETR/outputs/rtdetr_finetuned/model.safetensors
+
+Notebook - YOLOV8/best_yolov8_kerascv.weights.h5
+Notebook - YOLOV8/best_yolov8_kerascv_finetuned.keras
